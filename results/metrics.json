@@ -1,0 +1,63 @@
+{
+  "test_images": 196,
+  "test_accuracy": 0.9591836734693877,
+  "confusion_matrix": [
+    [
+      98,
+      0
+    ],
+    [
+      8,
+      90
+    ]
+  ],
+  "report": {
+    "standing": {
+      "precision": 0.9245283018867925,
+      "recall": 1.0,
+      "f1-score": 0.9607843137254902,
+      "support": 98.0
+    },
+    "walking": {
+      "precision": 1.0,
+      "recall": 0.9183673469387755,
+      "f1-score": 0.9574468085106383,
+      "support": 98.0
+    },
+    "accuracy": 0.9591836734693877,
+    "macro avg": {
+      "precision": 0.9622641509433962,
+      "recall": 0.9591836734693877,
+      "f1-score": 0.9591155611180643,
+      "support": 196.0
+    },
+    "weighted avg": {
+      "precision": 0.9622641509433962,
+      "recall": 0.9591836734693877,
+      "f1-score": 0.9591155611180643,
+      "support": 196.0
+    }
+  },
+  "unseen_person": {
+    "beige_top": {
+      "images": 14,
+      "accuracy": 1.0
+    },
+    "dark_clothing": {
+      "images": 79,
+      "accuracy": 0.8607594936708861
+    },
+    "grey_shirt": {
+      "images": 125,
+      "accuracy": 1.0
+    },
+    "lime_shirt": {
+      "images": 38,
+      "accuracy": 1.0
+    },
+    "olive_shirt": {
+      "images": 140,
+      "accuracy": 0.9285714285714286
+    }
+  }
+}

@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Redundant local dataset archive (data/ folder is tracked instead)
+data.zip
+
+# IDE / OS files
+.vscode/
+.DS_Store
+Thumbs.db

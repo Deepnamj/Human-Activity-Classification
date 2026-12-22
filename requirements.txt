@@ -1,0 +1,6 @@
+torch
+ultralytics==8.4.253
+opencv-python
+numpy
+scikit-learn
+matplotlib
